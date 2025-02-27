@@ -11,3 +11,5 @@ For instance this set of bars matches the following AL Style Bar set.
 ![image](https://github.com/user-attachments/assets/b640c00a-3cc3-47bc-b922-e629f0e1f462)
 
 ![image](https://github.com/user-attachments/assets/1082ee6c-c8c6-41a3-a0ae-282c4d4f6a03)
+
+A Style can be increased some by clicking on the name for the style. 
