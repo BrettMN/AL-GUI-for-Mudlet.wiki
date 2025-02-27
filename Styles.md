@@ -1,4 +1,4 @@
-## Intro 
+# Intro 
 The styles bars have been made to mirror the behavior of the Styles in Accursed Lands. 
 
 ![image](https://github.com/user-attachments/assets/6edc456a-9b44-4d71-b6a7-40f18d90d378)
