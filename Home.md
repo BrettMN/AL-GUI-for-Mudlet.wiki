@@ -1,1 +1,3 @@
-Welcome to the AL-GUI-for-Mudlet wiki!
+Welcome to the Accursed Lands Mudlet UI Help site. 
+
+
